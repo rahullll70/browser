@@ -1,15 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
 
-
 :root {
-  --page-bg: #1a1a18; /* Deep Earth */
-  --nav-bg: #262623; /* Polished Slate */
-  --address-bg: #121211; /* Inset Dark Stone */
-  --text-main: #e6e4dd; /* Bone White */
-  --text-muted: #a3a199; /* Ash */
-  --border-color: #383833; /* Dark Rock edge */
-  --hover-bg: #40403b; /* Weathered Basalt */
+  --page-bg: #1a1a18;
+  --nav-bg: #262623;
+  --address-bg: #121211;
+  --text-main: #e6e4dd;
+  --text-muted: #a3a199;
+  --border-color: #383833;
+  --hover-bg: #40403b;
   --font-poppins: 'Poppins', sans-serif;
 }
 
@@ -17,13 +16,13 @@
   body {
     background-color: var(--page-bg);
     color: var(--text-main);
-    /* Soft noise/texture feel */
+
     background-image: radial-gradient(
       var(--border-color) 0.5px,
       transparent 0.5px
     );
     background-size: 24px 24px;
-    /* Use the Poppins variable from your layout.tsx */
+
     font-family: var(--font-poppins), sans-serif;
     -webkit-font-smoothing: antialiased;
   }
@@ -33,29 +32,29 @@
   .navbar-container {
     background-color: var(--nav-bg);
     border-bottom: 1px solid var(--border-color);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Soft shadow for depth */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
   }
 
   .nav-button {
     color: var(--text-muted);
     transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-    /* Ensuring Poppins applies to buttons specifically */
+
     font-family: var(--font-poppins), sans-serif;
   }
 
   .nav-button:hover {
     background-color: var(--hover-bg);
     color: var(--text-main);
-    transform: translateY(-1px); /* Slight lift */
+    transform: translateY(-1px);
   }
 
   .address-bar {
     background-color: var(--address-bg);
     border: 1px solid var(--border-color);
     color: var(--text-main);
-    /* Inset shadow makes it look carved into the stone */
+
     box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
-    /* Ensures typed URLs use the clean Poppins font */
+
     font-family: var(--font-poppins), sans-serif;
   }
 }
